@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApnaSite Studio — Brand Kit & Color Palette</title>
+  <link rel="icon" href="Assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="tokens.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-body);
+      background: var(--bg-canvas);
+      color: var(--text-body);
+      line-height: 1.6;
+      padding: 40px 24px 80px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header.hero {
+      background: var(--color-brand-900);
+      color: var(--color-ivory-50);
+      border-radius: var(--radius-lg);
+      padding: 48px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 32px;
+      margin-bottom: 48px;
+      box-shadow: var(--shadow-lg);
+    }
+    header.hero img { width: 96px; height: 96px; border-radius: 22px; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: var(--color-brand-700);
+      color: var(--color-ivory-50);
+      border: 1px solid var(--color-brand-400);
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.15;
+      color: var(--color-ivory-50);
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-size: 24px;
+      color: var(--color-brand-950);
+      margin: 44px 0 16px;
+    }
+    .subtitle { color: var(--color-ivory-100); max-width: 600px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 16px;
+    }
+    .swatch {
+      background: var(--color-white);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: var(--shadow-sm);
+    }
+    .swatch:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .swatch-color {
+      height: 92px;
+      padding: 12px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .swatch-meta { padding: 12px 14px; }
+    .swatch-name { font-weight: 700; color: var(--color-brand-950); font-size: 15px; }
+    .swatch-token { font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); margin: 2px 0 6px; }
+    .swatch-role { font-size: 13px; color: var(--text-body); }
+    .lockups {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .surface-card {
+      border-radius: var(--radius-md);
+      padding: 32px;
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .surface-light { background: var(--color-ivory-50); color: var(--color-brand-950); }
+    .surface-dark { background: var(--color-brand-900); color: var(--color-ivory-50); border-color: var(--color-brand-700); }
+    .surface-card img.wordmark { max-width: 260px; height: auto; }
+    .assets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .asset-preview {
+      background: var(--color-white);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+    .asset-preview img { width: 100%; height: auto; border-radius: 8px; display: block; margin-bottom: 10px; }
+    .asset-preview span { font-family: var(--font-mono); font-size: 12px; color: var(--text-muted); }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--color-brand-950);
+      color: var(--color-ivory-50);
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <img src="Assets/icon.svg" alt="ApnaSite Studio Icon" />
+      <div>
+        <span class="badge">Brand Identity &amp; Design System</span>
+        <h1>ApnaSite Studio</h1>
+        <p class="subtitle">
+          Color palette, vector marks, and digital assets for <strong>apnasite.studio</strong> —
+          fast, local-first websites built for Indian businesses. Click any swatch to copy its hex code.
+        </p>
+      </div>
+    </header>
+
+    <h2>1. Brand Greens</h2>
+    <div class="grid" id="brand-greens"></div>
+
+    <h2>2. Warm Ivory &amp; Neutrals</h2>
+    <div class="grid" id="neutrals"></div>
+
+    <h2>3. Accents &amp; Semantic Colors</h2>
+    <div class="grid" id="accents"></div>
+
+    <h2>4. Logo &amp; Icon Lockups</h2>
+    <div class="lockups">
+      <div class="surface-card surface-light">
+        <img class="wordmark" src="Assets/logo.svg" alt="ApnaSite Primary Logo" />
+        <p><strong>Light Surface (#F4F2E3)</strong> — Primary wordmark + vector storefront icon.</p>
+        <img src="Assets/icon-reversed.svg" alt="Reversed Icon" width="64" height="64" />
+      </div>
+      <div class="surface-card surface-dark">
+        <img class="wordmark" src="Assets/logo-reversed.svg" alt="ApnaSite Reversed Logo" />
+        <p><strong>Brand Surface (#083315)</strong> — Reversed ivory wordmark + storefront icon.</p>
+        <img src="Assets/icon.svg" alt="Primary Icon" width="64" height="64" />
+      </div>
+    </div>
+
+    <h2>5. Generated Social &amp; Web Assets</h2>
+    <div class="assets-grid">
+      <div class="asset-preview">
+        <img src="Assets/og-image.png" alt="Open Graph Card" />
+        <span>Assets/og-image.png (1200×630)</span>
+      </div>
+      <div class="asset-preview">
+        <img src="Assets/social-banner.png" alt="Social Cover Banner" />
+        <span>Assets/social-banner.png (1500×500)</span>
+      </div>
+      <div class="asset-preview">
+        <img src="Assets/palette-card.png" alt="Palette Summary Card" />
+        <span>Assets/palette-card.png (1600×900)</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied!</div>
+
+  <script>
+    const groups = {
+      "brand-greens": [
+        { name: "Forest Ink", hex: "#023010", token: "--color-brand-950", role: "Wordmark ink & headings", lightText: true },
+        { name: "Apna Forest", hex: "#083315", token: "--color-brand-900", role: "Primary brand & icon surface", lightText: true },
+        { name: "Canopy Green", hex: "#125427", token: "--color-brand-700", role: "Hover states & subheads", lightText: true },
+        { name: "Emerald Craft", hex: "#1B7338", token: "--color-brand-600", role: "Links & actions on light", lightText: true },
+        { name: "Mint Sprout", hex: "#4CAF6E", token: "--color-brand-400", role: "Focus rings & dark accents", lightText: false },
+        { name: "Sage Wash", hex: "#E4EFE7", token: "--color-brand-100", role: "Subtle tints & badges", lightText: false }
+      ],
+      "neutrals": [
+        { name: "Warm Ivory", hex: "#F4F2E3", token: "--color-ivory-50", role: "Primary canvas & reversed ink", lightText: false },
+        { name: "Soft Parchment", hex: "#EAE7D3", token: "--color-ivory-100", role: "Secondary light surface", lightText: false },
+        { name: "Pure White", hex: "#FFFFFF", token: "--color-white", role: "Elevated UI cards", lightText: false },
+        { name: "Cool Slate", hex: "#9FA2A5", token: "--color-slate-400", role: "Wordmark secondary gray", lightText: false },
+        { name: "Graphite", hex: "#3E4448", token: "--color-slate-700", role: "Body copy on light", lightText: true },
+        { name: "Charcoal", hex: "#161B18", token: "--color-slate-900", role: "High-contrast neutral", lightText: true }
+      ],
+      "accents": [
+        { name: "Marigold Amber", hex: "#D97706", token: "--color-accent-amber", role: "Warm callouts & badges", lightText: true },
+        { name: "Terracotta Clay", hex: "#C2410C", token: "--color-accent-terra", role: "Seasonal / regional promo", lightText: true },
+        { name: "WhatsApp / Success", hex: "#16A34A", token: "--color-success", role: "Success & WhatsApp CTAs", lightText: true },
+        { name: "Info Blue", hex: "#0284C7", token: "--color-info", role: "Informational notices", lightText: true }
+      ]
+    };
+
+    const toast = document.getElementById("toast");
+    let timer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(timer);
+      timer = setTimeout(() => toast.classList.remove("show"), 1600);
+    }
+
+    for (const [id, items] of Object.entries(groups)) {
+      const el = document.getElementById(id);
+      items.forEach(item => {
+        const card = document.createElement("div");
+        card.className = "swatch";
+        card.innerHTML = `
+          <div class="swatch-color" style="background:${item.hex}; color:${item.lightText ? '#F4F2E3' : '#023010'};">
+            <span>${item.hex}</span>
+          </div>
+          <div class="swatch-meta">
+            <div class="swatch-name">${item.name}</div>
+            <div class="swatch-token">${item.token}</div>
+            <div class="swatch-role">${item.role}</div>
+          </div>
+        `;
+        card.addEventListener("click", () => {
+          navigator.clipboard?.writeText(item.hex);
+          showToast(`Copied ${item.hex} (${item.name})`);
+        });
+        el.appendChild(card);
+      });
+    }
+  </script>
+</body>
+</html>
+

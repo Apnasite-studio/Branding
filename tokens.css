@@ -1,0 +1,73 @@
+/* ==========================================================================
+   ApnaSite Studio (https://apnasite.studio/) — Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Brand Greens */
+  --color-brand-950: #023010; /* Forest Ink: wordmark & deepest ink */
+  --color-brand-900: #083315; /* Apna Forest: primary brand & icon surface */
+  --color-brand-800: #0D421E; /* Deep Canopy */
+  --color-brand-700: #125427; /* Canopy Green: hover & secondary headings */
+  --color-brand-600: #1B7338; /* Emerald Craft: primary CTA on light */
+  --color-brand-500: #28914B; /* Studio Green */
+  --color-brand-400: #4CAF6E; /* Mint Sprout: accents & focus on dark */
+  --color-brand-200: #B8DEC5; /* Soft Mint */
+  --color-brand-100: #E4EFE7; /* Sage Wash: subtle tints & badges */
+
+  /* Warm Ivory & Neutrals */
+  --color-ivory-50:  #F4F2E3; /* Warm Ivory: primary light canvas & reversed ink */
+  --color-ivory-100: #EAE7D3; /* Soft Parchment: secondary surface / borders */
+  --color-ivory-200: #DDD8BE; /* Sand Border */
+  --color-white:     #FFFFFF; /* Pure White: elevated cards */
+
+  --color-slate-400: #9FA2A5; /* Cool Slate: wordmark secondary & muted icons */
+  --color-slate-500: #6F7579; /* Muted Text */
+  --color-slate-700: #3E4448; /* Graphite: body text on light */
+  --color-slate-900: #161B18; /* Charcoal: high-contrast neutral */
+
+  /* Warm Accents */
+  --color-accent-amber:      #D97706; /* Marigold Amber */
+  --color-accent-amber-dark: #B45309; /* Deep Marigold */
+  --color-accent-amber-soft: #FEF3C7; /* Amber Tint */
+  --color-accent-terra:      #C2410C; /* Terracotta Clay */
+
+  /* Semantic Status */
+  --color-success:      #16A34A;
+  --color-success-soft: #DCFCE7;
+  --color-warning:      #D97706;
+  --color-warning-soft: #FEF3C7;
+  --color-error:        #DC2626;
+  --color-error-soft:   #FEE2E2;
+  --color-info:         #0284C7;
+  --color-info-soft:    #E0F2FE;
+
+  /* Semantic Aliases */
+  --bg-canvas:          var(--color-ivory-50);
+  --bg-surface:         var(--color-white);
+  --bg-surface-alt:     var(--color-ivory-100);
+  --bg-brand:           var(--color-brand-900);
+  --text-primary:       var(--color-brand-950);
+  --text-body:          var(--color-slate-700);
+  --text-muted:         var(--color-slate-500);
+  --text-on-brand:      var(--color-ivory-50);
+  --border-subtle:      var(--color-ivory-200);
+  --cta-primary-bg:     var(--color-brand-900);
+  --cta-primary-hover:  var(--color-brand-700);
+  --cta-primary-text:   var(--color-ivory-50);
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body:    'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:    'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Radii & Elevation */
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-pill: 9999px;
+
+  --shadow-sm: 0 1px 2px rgba(2, 48, 16, 0.06);
+  --shadow-md: 0 8px 24px rgba(2, 48, 16, 0.08);
+  --shadow-lg: 0 20px 48px rgba(2, 48, 16, 0.12);
+}
+
