@@ -3,22 +3,48 @@
    ========================================================================== */
 
 :root {
-  /* Brand Greens */
+  /* -------------------------------------------------------------------------
+     Brand Identity Greens
+     Used for: app icon, wordmark, brand surfaces, printed/social materials
+     ------------------------------------------------------------------------- */
   --color-brand-950: #023010; /* Forest Ink: wordmark & deepest ink */
   --color-brand-900: #083315; /* Apna Forest: primary brand & icon surface */
   --color-brand-800: #0D421E; /* Deep Canopy */
   --color-brand-700: #125427; /* Canopy Green: hover & secondary headings */
-  --color-brand-600: #1B7338; /* Emerald Craft: primary CTA on light */
+  --color-brand-600: #1B7338; /* Emerald Craft: interactive accents on light */
   --color-brand-500: #28914B; /* Studio Green */
   --color-brand-400: #4CAF6E; /* Mint Sprout: accents & focus on dark */
   --color-brand-200: #B8DEC5; /* Soft Mint */
   --color-brand-100: #E4EFE7; /* Sage Wash: subtle tints & badges */
 
+  /* -------------------------------------------------------------------------
+     Web Interactive Greens  (apnasite.studio website — preferred palette)
+     Used for: buttons, links, focus rings, hover states, form accents
+     The original site emerald palette — lighter & more vibrant than brand-900
+     ------------------------------------------------------------------------- */
+  --color-web-primary:    #047857; /* Emerald-700: primary CTA buttons & links */
+  --color-web-hover:      #065f46; /* Emerald-800: button hover / pressed */
+  --color-web-deep:       #064e3b; /* Emerald-900: hero accents, sidebar primary */
+  --color-web-soft:       #d1fae5; /* Emerald-100: soft tint backgrounds */
+  --color-web-faint:      #ecfdf5; /* Emerald-50: very subtle section wash */
+  --color-web-pale:       #a7f3d0; /* Emerald-200: selection highlight, borders */
+
   /* Warm Ivory & Neutrals */
-  --color-ivory-50:  #F4F2E3; /* Warm Ivory: primary light canvas & reversed ink */
+  --color-ivory-50:  #F4F2E3; /* Warm Ivory: brand canvas (icon/wordmark) & reversed ink */
   --color-ivory-100: #EAE7D3; /* Soft Parchment: secondary surface / borders */
   --color-ivory-200: #DDD8BE; /* Sand Border */
   --color-white:     #FFFFFF; /* Pure White: elevated cards */
+
+  /* Web-first neutrals (apnasite.studio site) */
+  --color-web-bg:         #fdfcfa; /* Warm white: page background */
+  --color-web-surface:    #ffffff; /* Card surfaces */
+  --color-web-parchment:  #f5f5f4; /* Muted section bg */
+  --color-web-border:     #e7e5e4; /* Hairlines & card borders */
+  --color-web-border-strong: #d6d3d1; /* Stronger dividers */
+  --color-web-ink:        #1c1917; /* Primary text */
+  --color-web-ink-strong: #44403c; /* Strong text */
+  --color-web-ink-soft:   #57534e; /* Body text */
+  --color-web-ink-mute:   #78716c; /* Muted / caption text */
 
   --color-slate-400: #9FA2A5; /* Cool Slate: wordmark secondary & muted icons */
   --color-slate-500: #6F7579; /* Muted Text */
@@ -41,7 +67,7 @@
   --color-info:         #0284C7;
   --color-info-soft:    #E0F2FE;
 
-  /* Semantic Aliases */
+  /* Semantic Aliases — Brand (icon/wordmark context) */
   --bg-canvas:          var(--color-ivory-50);
   --bg-surface:         var(--color-white);
   --bg-surface-alt:     var(--color-ivory-100);
@@ -54,6 +80,11 @@
   --cta-primary-bg:     var(--color-brand-900);
   --cta-primary-hover:  var(--color-brand-700);
   --cta-primary-text:   var(--color-ivory-50);
+
+  /* Semantic Aliases — Website Interactive (apnasite.studio preferred) */
+  --web-cta-bg:         var(--color-web-primary);
+  --web-cta-hover:      var(--color-web-hover);
+  --web-cta-text:       #ffffff;
 
   /* Typography */
   --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;

@@ -11,7 +11,12 @@
 
 Derived directly from the existing `ApnaSite` wordmark (`#023010`, `#9FA2A5`, `#F4F2E3`) and storefront app icon (`#083315` + `#F4F2E3`).
 
-### Brand Greens
+> [!IMPORTANT]
+> There are **two green contexts** — Brand Identity (icons, wordmark, print) and Web Interactive (apnasite.studio site). Use the right palette for each context.
+
+### 1a. Brand Identity Greens
+_For: app icon, wordmark, printed/social assets, branded dark sections_
+
 | Swatch | Token | Hex | Role |
 | :--- | :--- | :--- | :--- |
 | Forest Ink | `--color-brand-950` | `#023010` | Primary wordmark ink, display headings, highest-contrast dark ink |
@@ -24,10 +29,24 @@ Derived directly from the existing `ApnaSite` wordmark (`#023010`, `#9FA2A5`, `#
 | Soft Mint | `--color-brand-200` | `#B8DEC5` | Borders on tinted badges/cards |
 | Sage Wash | `--color-brand-100` | `#E4EFE7` | Subtle feature card backgrounds, pill badges |
 
+### 1b. Web Interactive Greens
+_For: apnasite.studio website buttons, links, focus rings, hover states_
+_This is the **preferred palette** for the live site — lighter and more vibrant than the brand identity greens_
+
+| Swatch | Token | Hex | Role |
+| :--- | :--- | :--- | :--- |
+| Emerald CTA | `--color-web-primary` | `#047857` | **Primary CTA buttons, links** (Tailwind emerald-700) |
+| Emerald Hover | `--color-web-hover` | `#065f46` | Button hover / pressed state (emerald-800) |
+| Emerald Deep | `--color-web-deep` | `#064e3b` | Hero accents, sidebar primary (emerald-900) |
+| Emerald Soft | `--color-web-soft` | `#d1fae5` | Soft tint backgrounds (emerald-100) |
+| Emerald Faint | `--color-web-faint` | `#ecfdf5` | Very subtle section wash (emerald-50) |
+| Emerald Pale | `--color-web-pale` | `#a7f3d0` | Text selection highlight, decorative borders (emerald-200) |
+
 ### Warm Ivory & Neutrals
 | Swatch | Token | Hex | Role |
 | :--- | :--- | :--- | :--- |
-| Warm Ivory | `--color-ivory-50` | `#F4F2E3` | Primary light canvas, reversed logo & storefront icon ink |
+| Warm Ivory | `--color-ivory-50` | `#F4F2E3` | Brand identity canvas, reversed logo & storefront icon ink |
+| Warm White | `--color-web-bg` | `#fdfcfa` | apnasite.studio page background (warmer than #fff, lighter than ivory) |
 | Soft Parchment | `--color-ivory-100` | `#EAE7D3` | Secondary light surface, alternating sections |
 | Sand Border | `--color-ivory-200` | `#DDD8BE` | Subtle hairlines & card borders on ivory |
 | Pure White | `--color-white` | `#FFFFFF` | Elevated cards, forms, pricing tables |
@@ -100,5 +119,5 @@ Derived directly from the existing `ApnaSite` wordmark (`#023010`, `#9FA2A5`, `#
 - `Assets/avatar-1024.png` (1024×1024 for WhatsApp Business, Instagram, LinkedIn, Google Business)
 - `Assets/og-image.png` (1200×630 Open Graph share card)
 - `Assets/social-banner.png` (1500×500 X / LinkedIn cover banner)
-- `Assets/palette-card.png` (1600×900 shareable color palette sheet)
+- `Assets/palette-card.png` (1600×900 shareable color palette sheet — shows brand identity palette; web interactive palette uses `#047857` as primary)
 
