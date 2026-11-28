@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ApnaSite Studio reversed storefront icon">
-  <!-- Rounded Warm Ivory Background (#F4F2E3) -->
-  <rect width="512" height="512" rx="112" fill="#F4F2E3"/>
+  <!-- Rounded Warm Ivory Background (#fdfcfa) -->
+  <rect width="512" height="512" rx="112" fill="#fdfcfa"/>
 
-  <!-- Exact 5-Scallop Storefront in Apna Forest (#083315) -->
-  <g fill="#083315">
+  <!-- Exact 5-Scallop Storefront in Apna Forest (#064e3b) -->
+  <g fill="#064e3b">
     <!-- Top Sign Bar -->
     <path fill-rule="evenodd" d="
       M 148 97 H 363 A 18 18 0 0 1 381 115 V 136 H 130 V 115 A 18 18 0 0 1 148 97 Z
@@ -33,13 +33,13 @@
     <rect x="99" y="396" width="313" height="17" rx="8.5"/>
 
     <!-- Door Frame -->
-    <path fill="none" stroke="#083315" stroke-width="13" stroke-linejoin="round" d="
+    <path fill="none" stroke="#064e3b" stroke-width="13" stroke-linejoin="round" d="
       M 167.5 398 V 313 A 12 12 0 0 1 179.5 301 H 218.5 A 12 12 0 0 1 230.5 313 V 398
     "/>
     <!-- Door Handle -->
     <rect x="208" y="343" width="8" height="18" rx="4"/>
 
     <!-- Display Window -->
-    <rect x="265.5" y="301.5" width="82" height="61" rx="6" fill="none" stroke="#083315" stroke-width="13" stroke-linejoin="round"/>
+    <rect x="265.5" y="301.5" width="82" height="61" rx="6" fill="none" stroke="#064e3b" stroke-width="13" stroke-linejoin="round"/>
   </g>
 </svg>

@@ -146,33 +146,30 @@
       </div>
     </header>
 
-    <h2>1. Web Interactive Greens (apnasite.studio)</h2>
+    <h2>1. Emerald Palette (apnasite.studio)</h2>
     <div class="grid" id="web-greens"></div>
 
-    <h2>2. Brand Identity Greens</h2>
-    <div class="grid" id="brand-greens"></div>
-
-    <h2>3. Warm Ivory &amp; Neutrals</h2>
+    <h2>2. Warm Stone Neutrals</h2>
     <div class="grid" id="neutrals"></div>
 
-    <h2>4. Accents &amp; Semantic Colors</h2>
+    <h2>3. Accents &amp; Semantic Colors</h2>
     <div class="grid" id="accents"></div>
 
-    <h2>5. Logo &amp; Icon Lockups</h2>
+    <h2>4. Logo &amp; Icon Lockups</h2>
     <div class="lockups">
       <div class="surface-card surface-light">
         <img class="wordmark" src="Assets/logo.svg" alt="ApnaSite Primary Logo" />
-        <p><strong>Light Surface (#F4F2E3)</strong> — Primary wordmark + vector storefront icon.</p>
+        <p><strong>Light Surface (#fdfcfa)</strong> — Primary wordmark + vector storefront icon.</p>
         <img src="Assets/icon-reversed.svg" alt="Reversed Icon" width="64" height="64" />
       </div>
       <div class="surface-card surface-dark">
         <img class="wordmark" src="Assets/logo-reversed.svg" alt="ApnaSite Reversed Logo" />
-        <p><strong>Brand Surface (#083315)</strong> — Reversed ivory wordmark + storefront icon.</p>
+        <p><strong>Deep Emerald Surface (#064e3b)</strong> — Reversed wordmark + storefront icon.</p>
         <img src="Assets/icon.svg" alt="Primary Icon" width="64" height="64" />
       </div>
     </div>
 
-    <h2>6. Generated Social &amp; Web Assets</h2>
+    <h2>5. Generated Social &amp; Web Assets</h2>
     <div class="assets-grid">
       <div class="asset-preview">
         <img src="Assets/og-image.png" alt="Open Graph Card" />
@@ -194,34 +191,26 @@
   <script>
     const groups = {
       "web-greens": [
-        { name: "Emerald CTA", hex: "#047857", token: "--color-web-primary", role: "Primary CTA buttons & links", lightText: true },
-        { name: "Emerald Hover", hex: "#065f46", token: "--color-web-hover", role: "Button hover / pressed state", lightText: true },
-        { name: "Emerald Deep", hex: "#064e3b", token: "--color-web-deep", role: "Sticky banner & footer surface", lightText: true },
-        { name: "Emerald Soft", hex: "#d1fae5", token: "--color-web-soft", role: "Soft tint badges & pills", lightText: false },
-        { name: "Emerald Faint", hex: "#ecfdf5", token: "--color-web-faint", role: "Subtle section wash", lightText: false },
-        { name: "Emerald Pale", hex: "#a7f3d0", token: "--color-web-pale", role: "Dark-surface icon accents", lightText: false }
-      ],
-      "brand-greens": [
-        { name: "Forest Ink", hex: "#023010", token: "--color-brand-950", role: "Wordmark ink & headings", lightText: true },
-        { name: "Apna Forest", hex: "#083315", token: "--color-brand-900", role: "Primary brand & icon surface", lightText: true },
-        { name: "Canopy Green", hex: "#125427", token: "--color-brand-700", role: "Hover states & subheads", lightText: true },
-        { name: "Emerald Craft", hex: "#1B7338", token: "--color-brand-600", role: "Links & actions on light", lightText: true },
-        { name: "Mint Sprout", hex: "#4CAF6E", token: "--color-brand-400", role: "Focus rings & dark accents", lightText: false },
-        { name: "Sage Wash", hex: "#E4EFE7", token: "--color-brand-100", role: "Subtle tints & badges", lightText: false }
+        { name: "Emerald Primary", hex: "#047857", token: "--color-brand-700", role: "Primary CTA buttons & links", lightText: true },
+        { name: "Emerald Dark", hex: "#065f46", token: "--color-brand-800", role: "Button hover / pressed state", lightText: true },
+        { name: "Emerald Deep", hex: "#064e3b", token: "--color-brand-900", role: "Banner, footer, sidebar & app icon", lightText: true },
+        { name: "Emerald 950", hex: "#022c22", token: "--color-brand-950", role: "Dark-mode canvas & deepest ink", lightText: true },
+        { name: "Emerald Soft", hex: "#d1fae5", token: "--color-brand-100", role: "Soft tint badges & pills", lightText: false },
+        { name: "Emerald Faint", hex: "#ecfdf5", token: "--color-brand-50", role: "Subtle section wash", lightText: false }
       ],
       "neutrals": [
-        { name: "Warm Ivory", hex: "#F4F2E3", token: "--color-ivory-50", role: "Primary canvas & reversed ink", lightText: false },
-        { name: "Soft Parchment", hex: "#EAE7D3", token: "--color-ivory-100", role: "Secondary light surface", lightText: false },
-        { name: "Pure White", hex: "#FFFFFF", token: "--color-white", role: "Elevated UI cards", lightText: false },
-        { name: "Cool Slate", hex: "#9FA2A5", token: "--color-slate-400", role: "Wordmark secondary gray", lightText: false },
-        { name: "Graphite", hex: "#3E4448", token: "--color-slate-700", role: "Body copy on light", lightText: true },
-        { name: "Charcoal", hex: "#161B18", token: "--color-slate-900", role: "High-contrast neutral", lightText: true }
+        { name: "Warm White", hex: "#fdfcfa", token: "--color-web-bg", role: "Page background & reversed ink", lightText: false },
+        { name: "Pure White", hex: "#ffffff", token: "--color-white", role: "Elevated UI cards", lightText: false },
+        { name: "Parchment", hex: "#f5f5f4", token: "--color-web-parchment", role: "Muted secondary surface", lightText: false },
+        { name: "Stone Border", hex: "#e7e5e4", token: "--color-web-border", role: "Card & divider hairlines", lightText: false },
+        { name: "Stone 600", hex: "#57534e", token: "--color-web-ink-soft", role: "Body copy on light", lightText: true },
+        { name: "Stone 900", hex: "#1c1917", token: "--color-web-ink", role: "High-contrast headings", lightText: true }
       ],
       "accents": [
-        { name: "Marigold Amber", hex: "#D97706", token: "--color-accent-amber", role: "Warm callouts & badges", lightText: true },
-        { name: "Terracotta Clay", hex: "#C2410C", token: "--color-accent-terra", role: "Seasonal / regional promo", lightText: true },
-        { name: "WhatsApp / Success", hex: "#16A34A", token: "--color-success", role: "Success & WhatsApp CTAs", lightText: true },
-        { name: "Info Blue", hex: "#0284C7", token: "--color-info", role: "Informational notices", lightText: true }
+        { name: "Marigold Amber", hex: "#d97706", token: "--color-accent-amber", role: "Warm callouts & badges", lightText: true },
+        { name: "Terracotta Clay", hex: "#c2410c", token: "--color-accent-terra", role: "Seasonal promo", lightText: true },
+        { name: "Error Red", hex: "#dc2626", token: "--color-error", role: "Form validation errors", lightText: true },
+        { name: "Info Blue", hex: "#0284c7", token: "--color-info", role: "Informational notices", lightText: true }
       ]
     };
 

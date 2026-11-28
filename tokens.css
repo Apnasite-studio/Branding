@@ -4,84 +4,70 @@
 
 :root {
   /* -------------------------------------------------------------------------
-     Brand Identity Greens
-     Used for: app icon, wordmark, brand surfaces, printed/social materials
+     Emerald Palette (apnasite.studio true palette)
      ------------------------------------------------------------------------- */
-  --color-brand-950: #023010; /* Forest Ink: wordmark & deepest ink */
-  --color-brand-900: #083315; /* Apna Forest: primary brand & icon surface */
-  --color-brand-800: #0D421E; /* Deep Canopy */
-  --color-brand-700: #125427; /* Canopy Green: hover & secondary headings */
-  --color-brand-600: #1B7338; /* Emerald Craft: interactive accents on light */
-  --color-brand-500: #28914B; /* Studio Green */
-  --color-brand-400: #4CAF6E; /* Mint Sprout: accents & focus on dark */
-  --color-brand-200: #B8DEC5; /* Soft Mint */
-  --color-brand-100: #E4EFE7; /* Sage Wash: subtle tints & badges */
+  --color-brand-950: #022c22; /* Emerald 950: dark mode bg, deepest ink */
+  --color-brand-900: #064e3b; /* Emerald Deep: sticky banner, footer, sidebar, app icon */
+  --color-brand-800: #065f46; /* Emerald Dark: button hover / pressed state */
+  --color-brand-700: #047857; /* Emerald Primary: primary CTA buttons, links, focus rings */
+  --color-brand-600: #059669; /* Emerald 600: secondary interactive green */
+  --color-brand-500: #10b981; /* Emerald 500: positive indicators */
+  --color-brand-400: #34d399; /* Emerald 400: dark-mode primary accent */
+  --color-brand-300: #6ee7b7; /* Emerald 300: dark-mode muted accent */
+  --color-brand-200: #a7f3d0; /* Emerald Pale: selection highlight, decorative borders */
+  --color-brand-100: #d1fae5; /* Emerald Soft: soft tint backgrounds & badges */
+  --color-brand-50:  #ecfdf5; /* Emerald Faint: very subtle section wash */
 
-  /* -------------------------------------------------------------------------
-     Web Interactive Greens  (apnasite.studio website — preferred palette)
-     Used for: buttons, links, focus rings, hover states, form accents
-     The original site emerald palette — lighter & more vibrant than brand-900
-     ------------------------------------------------------------------------- */
-  --color-web-primary:    #047857; /* Emerald-700: primary CTA buttons & links */
-  --color-web-hover:      #065f46; /* Emerald-800: button hover / pressed */
-  --color-web-deep:       #064e3b; /* Emerald-900: hero accents, sidebar primary */
-  --color-web-soft:       #d1fae5; /* Emerald-100: soft tint backgrounds */
-  --color-web-faint:      #ecfdf5; /* Emerald-50: very subtle section wash */
-  --color-web-pale:       #a7f3d0; /* Emerald-200: selection highlight, borders */
+  /* Web Interactive Aliases */
+  --color-web-primary:    #047857;
+  --color-web-hover:      #065f46;
+  --color-web-deep:       #064e3b;
+  --color-web-soft:       #d1fae5;
+  --color-web-faint:      #ecfdf5;
+  --color-web-pale:       #a7f3d0;
 
-  /* Warm Ivory & Neutrals */
-  --color-ivory-50:  #F4F2E3; /* Warm Ivory: brand canvas (icon/wordmark) & reversed ink */
-  --color-ivory-100: #EAE7D3; /* Soft Parchment: secondary surface / borders */
-  --color-ivory-200: #DDD8BE; /* Sand Border */
-  --color-white:     #FFFFFF; /* Pure White: elevated cards */
-
-  /* Web-first neutrals (apnasite.studio site) */
-  --color-web-bg:         #fdfcfa; /* Warm white: page background */
-  --color-web-surface:    #ffffff; /* Card surfaces */
-  --color-web-parchment:  #f5f5f4; /* Muted section bg */
-  --color-web-border:     #e7e5e4; /* Hairlines & card borders */
-  --color-web-border-strong: #d6d3d1; /* Stronger dividers */
-  --color-web-ink:        #1c1917; /* Primary text */
-  --color-web-ink-strong: #44403c; /* Strong text */
-  --color-web-ink-soft:   #57534e; /* Body text */
-  --color-web-ink-mute:   #78716c; /* Muted / caption text */
-
-  --color-slate-400: #9FA2A5; /* Cool Slate: wordmark secondary & muted icons */
-  --color-slate-500: #6F7579; /* Muted Text */
-  --color-slate-700: #3E4448; /* Graphite: body text on light */
-  --color-slate-900: #161B18; /* Charcoal: high-contrast neutral */
+  /* Neutrals (apnasite.studio warm stone) */
+  --color-white:             #ffffff;
+  --color-web-bg:            #fdfcfa;
+  --color-web-surface:       #ffffff;
+  --color-web-parchment:     #f5f5f4;
+  --color-web-border:        #e7e5e4;
+  --color-web-border-strong: #d6d3d1;
+  --color-web-ink:           #1c1917;
+  --color-web-ink-strong:    #44403c;
+  --color-web-ink-soft:      #57534e;
+  --color-web-ink-mute:      #78716c;
+  --color-slate-400:         #9fa2a5;
 
   /* Warm Accents */
-  --color-accent-amber:      #D97706; /* Marigold Amber */
-  --color-accent-amber-dark: #B45309; /* Deep Marigold */
-  --color-accent-amber-soft: #FEF3C7; /* Amber Tint */
-  --color-accent-terra:      #C2410C; /* Terracotta Clay */
+  --color-accent-amber:      #d97706;
+  --color-accent-amber-dark: #b45309;
+  --color-accent-amber-soft: #fef3c7;
+  --color-accent-terra:      #c2410c;
 
   /* Semantic Status */
-  --color-success:      #16A34A;
-  --color-success-soft: #DCFCE7;
-  --color-warning:      #D97706;
-  --color-warning-soft: #FEF3C7;
-  --color-error:        #DC2626;
-  --color-error-soft:   #FEE2E2;
-  --color-info:         #0284C7;
-  --color-info-soft:    #E0F2FE;
+  --color-success:      #047857;
+  --color-success-soft: #d1fae5;
+  --color-warning:      #d97706;
+  --color-warning-soft: #fef3c7;
+  --color-error:        #dc2626;
+  --color-error-soft:   #fee2e2;
+  --color-info:         #0284c7;
+  --color-info-soft:    #e0f2fe;
 
-  /* Semantic Aliases — Brand (icon/wordmark context) */
-  --bg-canvas:          var(--color-ivory-50);
+  /* Semantic Aliases */
+  --bg-canvas:          var(--color-web-bg);
   --bg-surface:         var(--color-white);
-  --bg-surface-alt:     var(--color-ivory-100);
+  --bg-surface-alt:     var(--color-web-parchment);
   --bg-brand:           var(--color-brand-900);
-  --text-primary:       var(--color-brand-950);
-  --text-body:          var(--color-slate-700);
-  --text-muted:         var(--color-slate-500);
-  --text-on-brand:      var(--color-ivory-50);
-  --border-subtle:      var(--color-ivory-200);
-  --cta-primary-bg:     var(--color-brand-900);
-  --cta-primary-hover:  var(--color-brand-700);
-  --cta-primary-text:   var(--color-ivory-50);
-
-  /* Semantic Aliases — Website Interactive (apnasite.studio preferred) */
+  --text-primary:       var(--color-web-ink);
+  --text-body:          var(--color-web-ink-soft);
+  --text-muted:         var(--color-web-ink-mute);
+  --text-on-brand:      var(--color-white);
+  --border-subtle:      var(--color-web-border);
+  --cta-primary-bg:     var(--color-brand-700);
+  --cta-primary-hover:  var(--color-brand-800);
+  --cta-primary-text:   var(--color-white);
   --web-cta-bg:         var(--color-web-primary);
   --web-cta-hover:      var(--color-web-hover);
   --web-cta-text:       #ffffff;
@@ -97,8 +83,7 @@
   --radius-lg:   20px;
   --radius-pill: 9999px;
 
-  --shadow-sm: 0 1px 2px rgba(2, 48, 16, 0.06);
-  --shadow-md: 0 8px 24px rgba(2, 48, 16, 0.08);
-  --shadow-lg: 0 20px 48px rgba(2, 48, 16, 0.12);
+  --shadow-sm: 0 1px 2px rgba(2, 44, 34, 0.06);
+  --shadow-md: 0 8px 24px rgba(2, 44, 34, 0.08);
+  --shadow-lg: 0 20px 48px rgba(2, 44, 34, 0.12);
 }
-

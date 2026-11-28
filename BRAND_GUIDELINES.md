@@ -9,63 +9,47 @@
 
 ## 1. Color Palette
 
-Derived directly from the existing `ApnaSite` wordmark (`#023010`, `#9FA2A5`, `#F4F2E3`) and storefront app icon (`#083315` + `#F4F2E3`).
+All products (`apnasite.studio`, `Leads-Dashboard`, `client-dashboard`, and vector brand assets) share one unified **Emerald & Warm Stone** palette.
 
-> [!IMPORTANT]
-> There are **two green contexts** — Brand Identity (icons, wordmark, print) and Web Interactive (apnasite.studio site). Use the right palette for each context.
-
-### 1a. Brand Identity Greens
-_For: app icon, wordmark, printed/social assets, branded dark sections_
-
+### Emerald Greens
 | Swatch | Token | Hex | Role |
 | :--- | :--- | :--- | :--- |
-| Forest Ink | `--color-brand-950` | `#023010` | Primary wordmark ink, display headings, highest-contrast dark ink |
-| Apna Forest | `--color-brand-900` | `#083315` | Primary brand surface, app icon background, primary CTA |
-| Deep Canopy | `--color-brand-800` | `#0D421E` | Elevated cards on dark brand sections |
-| Canopy Green | `--color-brand-700` | `#125427` | Primary button hover, secondary headings |
-| Emerald Craft | `--color-brand-600` | `#1B7338` | Interactive text links & active states on light surfaces |
-| Studio Green | `--color-brand-500` | `#28914B` | Positive UI indicators, feature icons |
-| Mint Sprout | `--color-brand-400` | `#4CAF6E` | Focus rings, highlights & links on dark `#083315` backgrounds |
-| Soft Mint | `--color-brand-200` | `#B8DEC5` | Borders on tinted badges/cards |
-| Sage Wash | `--color-brand-100` | `#E4EFE7` | Subtle feature card backgrounds, pill badges |
+| Emerald 950 | `--color-brand-950` | `#022c22` | Dark-mode canvas, deepest wordmark ink |
+| Emerald Deep | `--color-brand-900` | `#064e3b` | Sticky banner, footer, sidebar, app icon background |
+| Emerald Dark | `--color-brand-800` | `#065f46` | Button hover / pressed state |
+| Emerald Primary | `--color-brand-700` | `#047857` | **Primary CTA buttons, links, focus rings** |
+| Emerald 600 | `--color-brand-600` | `#059669` | Secondary interactive green |
+| Emerald 500 | `--color-brand-500` | `#10b981` | Positive status indicators |
+| Emerald 400 | `--color-brand-400` | `#34d399` | Dark-mode primary accent |
+| Emerald Pale | `--color-brand-200` | `#a7f3d0` | Selection highlight, decorative borders |
+| Emerald Soft | `--color-brand-100` | `#d1fae5` | Soft tint backgrounds & pill badges |
+| Emerald Faint | `--color-brand-50` | `#ecfdf5` | Very subtle section wash |
 
-### 1b. Web Interactive Greens
-_For: apnasite.studio website buttons, links, focus rings, hover states_
-_This is the **preferred palette** for the live site — lighter and more vibrant than the brand identity greens_
-
+### Warm Stone Neutrals
 | Swatch | Token | Hex | Role |
 | :--- | :--- | :--- | :--- |
-| Emerald CTA | `--color-web-primary` | `#047857` | **Primary CTA buttons, links** (Tailwind emerald-700) |
-| Emerald Hover | `--color-web-hover` | `#065f46` | Button hover / pressed state (emerald-800) |
-| Emerald Deep | `--color-web-deep` | `#064e3b` | Hero accents, sidebar primary (emerald-900) |
-| Emerald Soft | `--color-web-soft` | `#d1fae5` | Soft tint backgrounds (emerald-100) |
-| Emerald Faint | `--color-web-faint` | `#ecfdf5` | Very subtle section wash (emerald-50) |
-| Emerald Pale | `--color-web-pale` | `#a7f3d0` | Text selection highlight, decorative borders (emerald-200) |
-
-### Warm Ivory & Neutrals
-| Swatch | Token | Hex | Role |
-| :--- | :--- | :--- | :--- |
-| Warm Ivory | `--color-ivory-50` | `#F4F2E3` | Brand identity canvas, reversed logo & storefront icon ink |
-| Warm White | `--color-web-bg` | `#fdfcfa` | apnasite.studio page background (warmer than #fff, lighter than ivory) |
-| Soft Parchment | `--color-ivory-100` | `#EAE7D3` | Secondary light surface, alternating sections |
-| Sand Border | `--color-ivory-200` | `#DDD8BE` | Subtle hairlines & card borders on ivory |
-| Pure White | `--color-white` | `#FFFFFF` | Elevated cards, forms, pricing tables |
-| Cool Slate | `--color-slate-400` | `#9FA2A5` | Secondary wordmark accent, muted icons |
-| Muted Text | `--color-slate-500` | `#6F7579` | Captions, metadata, helper text |
-| Graphite | `--color-slate-700` | `#3E4448` | Body copy on light backgrounds |
-| Charcoal | `--color-slate-900` | `#161B18` | High-contrast neutral copy |
+| Warm White | `--color-web-bg` | `#fdfcfa` | Page background, reversed mark ink |
+| Pure White | `--color-white` | `#ffffff` | Elevated cards, forms, pricing tables |
+| Parchment | `--color-web-parchment` | `#f5f5f4` | Secondary light surface, alternating sections |
+| Stone Border | `--color-web-border` | `#e7e5e4` | Subtle hairlines & card borders |
+| Strong Border | `--color-web-border-strong` | `#d6d3d1` | Secondary button borders |
+| Stone 500 | `--color-web-ink-mute` | `#78716c` | Captions, metadata, helper text |
+| Stone 600 | `--color-web-ink-soft` | `#57534e` | Body copy on light backgrounds |
+| Stone 700 | `--color-web-ink-strong` | `#44403c` | Strong body copy |
+| Stone 900 | `--color-web-ink` | `#1c1917` | High-contrast headings & primary text |
+| Cool Slate | `--color-slate-400` | `#9fa2a5` | Secondary wordmark accent |
 
 ### Accents & Semantic Status
 | Swatch | Token | Hex | Role |
 | :--- | :--- | :--- | :--- |
-| Marigold Amber | `--color-accent-amber` | `#D97706` | Warmth, hospitality callouts, "Fast Launch" / "Popular" badges |
-| Deep Marigold | `--color-accent-amber-dark` | `#B45309` | Accessible amber text on `#FEF3C7` |
-| Amber Tint | `--color-accent-amber-soft` | `#FEF3C7` | Highlight badge background |
-| Terracotta Clay | `--color-accent-terra` | `#C2410C` | Seasonal / regional promo highlights |
-| Success | `--color-success` | `#16A34A` | WhatsApp & live status indicators (`#DCFCE7` soft) |
-| Warning | `--color-warning` | `#D97706` | Caution states (`#FEF3C7` soft) |
-| Error | `--color-error` | `#DC2626` | Form validation errors (`#FEE2E2` soft) |
-| Info | `--color-info` | `#0284C7` | Informational banners (`#E0F2FE` soft) |
+| Marigold Amber | `--color-accent-amber` | `#d97706` | Warmth, "Most Popular" / highlight badges |
+| Deep Marigold | `--color-accent-amber-dark` | `#b45309` | Accessible amber text on `#fef3c7` |
+| Amber Tint | `--color-accent-amber-soft` | `#fef3c7` | Highlight badge background |
+| Terracotta Clay | `--color-accent-terra` | `#c2410c` | Seasonal / regional promo highlights |
+| Success | `--color-success` | `#047857` | WhatsApp & live status indicators (`#d1fae5` soft) |
+| Warning | `--color-warning` | `#d97706` | Caution states (`#fef3c7` soft) |
+| Error | `--color-error` | `#dc2626` | Form validation errors (`#fee2e2` soft) |
+| Info | `--color-info` | `#0284c7` | Informational banners (`#e0f2fe` soft) |
 
 ---
 
@@ -80,8 +64,8 @@ _This is the **preferred palette** for the live site — lighter and more vibran
 
 ## 3. Logo & Icon Usage
 
-- **Primary Wordmark (`Assets/logo.svg`):** Pure-vector wordmark + storefront mark for `#fdfcfa` (Warm White), `#F4F2E3` (Warm Ivory), or `#FFFFFF` light backgrounds.
-- **Reversed Wordmark (`Assets/logo-reversed.svg`):** Pure-vector reversed wordmark + storefront mark for `#064e3b` (Emerald Deep), `#083315` (Apna Forest), or `#023010` dark backgrounds.
+- **Primary Wordmark (`Assets/logo.svg`):** Pure-vector wordmark + storefront mark for `#fdfcfa` (Warm White) or `#ffffff` light backgrounds.
+- **Reversed Wordmark (`Assets/logo-reversed.svg`):** Pure-vector reversed wordmark + storefront mark for `#064e3b` (Emerald Deep) or `#022c22` (Emerald 950) dark backgrounds.
 - **Pure-Vector Storefront Icons (`Assets/icon.svg`, `Assets/icon-reversed.svg`, `Assets/favicon.svg`):** Infinite-scale vector versions of the rounded storefront mark (without embedded raster PNGs).
 - **Clear Space:** Maintain at least `0.25×` the icon width of clear space around all logo lockups.
 
@@ -96,7 +80,7 @@ _This is the **preferred palette** for the live site — lighter and more vibran
 <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png">
-<meta name="theme-color" content="#083315">
+<meta name="theme-color" content="#064e3b">
 
 <!-- Open Graph / Social -->
 <meta property="og:title" content="ApnaSite Studio — Fast Websites for Indian Businesses">
@@ -106,18 +90,3 @@ _This is the **preferred palette** for the live site — lighter and more vibran
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 ```
-
----
-
-## 5. Asset Inventory
-
-- `tokens.css` & `tokens.json` — CSS custom properties & JSON design tokens
-- `brand-kit.html` — Interactive visual brand sheet (open in any browser)
-- `Assets/icon.svg` & `Assets/icon-reversed.svg` — Pure-vector 512×512 storefront icons
-- `Assets/favicon.svg`, `Assets/favicon.ico`, `Assets/favicon-16x16.png`, `Assets/favicon-32x32.png`
-- `Assets/apple-touch-icon.png` (180×180)
-- `Assets/avatar-1024.png` (1024×1024 for WhatsApp Business, Instagram, LinkedIn, Google Business)
-- `Assets/og-image.png` (1200×630 Open Graph share card)
-- `Assets/social-banner.png` (1500×500 X / LinkedIn cover banner)
-- `Assets/palette-card.png` (1600×900 shareable color palette sheet — shows brand identity palette; web interactive palette uses `#047857` as primary)
-
