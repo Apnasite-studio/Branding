@@ -2,8 +2,8 @@
 
 **Website:** https://apnasite.studio/  
 **Contact:** `hello@apnasite.studio`  
-**Location:** Bengaluru, India  
-**Positioning:** Fast, local-first websites, landing pages, and e-commerce storefronts built for Indian small businesses (cafes, clinics, boutiques, gyms, local shops) with regional language support, WhatsApp integration, and Google Maps/Business setup.
+**Service Area:** Serving businesses across India  
+**Positioning:** Fast, mobile-first websites, landing pages, e-commerce storefronts, and SEO/Google setup built for Indian small businesses (restaurants, salons, clinics, gyms, real estate, local shops) with WhatsApp integration and Google Maps/Business setup.
 
 ---
 
@@ -71,17 +71,17 @@ _This is the **preferred palette** for the live site — lighter and more vibran
 
 ## 2. Typography
 
-- **Display / Headings:** `Plus Jakarta Sans` (weights `600`, `700`, `800`, tight tracking `-0.02em`)
-- **Body / UI:** `Inter` (weights `400`, `500`, `600`, `line-height: 1.6`)
-- **Code / Subdomain Previews:** `JetBrains Mono` (e.g., `yourshop.apnasite.studio`)
-- **Regional Script Fallbacks:** `Noto Sans Kannada`, `Noto Sans Telugu`, `Noto Sans Devanagari` for multi-lingual client demos and regional landing pages.
+- **Display / Headings:** `Schibsted Grotesk` (weights `400`–`800`, tight tracking `-0.02em` to `-0.03em`)
+- **Body / UI:** `Geist` (weights `400`, `500`, `600`, `line-height: 1.6`)
+- **Code / Kickers / Subdomain Previews:** `Geist Mono` & `Space Mono` (e.g., `yourshop.apnasite.studio`)
+- **Regional Script Fallbacks:** `Noto Sans Kannada`, `Noto Sans Telugu`, `Noto Sans Devanagari` for multi-lingual client demos.
 
 ---
 
 ## 3. Logo & Icon Usage
 
-- **Primary Wordmark (`Assets/logo.svg`):** Use on `#F4F2E3` (Warm Ivory) or `#FFFFFF` light backgrounds.
-- **Reversed Wordmark (`Assets/logo-reversed.svg`):** Use on `#083315` (Apna Forest) or `#023010` dark backgrounds.
+- **Primary Wordmark (`Assets/logo.svg`):** Pure-vector wordmark + storefront mark for `#fdfcfa` (Warm White), `#F4F2E3` (Warm Ivory), or `#FFFFFF` light backgrounds.
+- **Reversed Wordmark (`Assets/logo-reversed.svg`):** Pure-vector reversed wordmark + storefront mark for `#064e3b` (Emerald Deep), `#083315` (Apna Forest), or `#023010` dark backgrounds.
 - **Pure-Vector Storefront Icons (`Assets/icon.svg`, `Assets/icon-reversed.svg`, `Assets/favicon.svg`):** Infinite-scale vector versions of the rounded storefront mark (without embedded raster PNGs).
 - **Clear Space:** Maintain at least `0.25×` the icon width of clear space around all logo lockups.
 
@@ -91,17 +91,17 @@ _This is the **preferred palette** for the live site — lighter and more vibran
 
 ```html
 <!-- Favicons & PWA -->
-<link rel="icon" href="/Assets/favicon.ico" sizes="any">
-<link rel="icon" href="/Assets/favicon.svg" type="image/svg+xml">
-<link rel="icon" type="image/png" sizes="32x32" href="/Assets/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/Assets/favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/Assets/apple-touch-icon.png">
+<link rel="icon" href="/brand/favicon.ico" sizes="any">
+<link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/brand/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/brand/apple-touch-icon.png">
 <meta name="theme-color" content="#083315">
 
 <!-- Open Graph / Social -->
 <meta property="og:title" content="ApnaSite Studio — Fast Websites for Indian Businesses">
 <meta property="og:description" content="Custom business websites, landing pages, WhatsApp & Google Maps integration built in days.">
-<meta property="og:image" content="https://apnasite.studio/Assets/og-image.png">
+<meta property="og:image" content="https://apnasite.studio/brand/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">

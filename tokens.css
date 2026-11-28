@@ -87,9 +87,9 @@
   --web-cta-text:       #ffffff;
 
   /* Typography */
-  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
-  --font-body:    'Inter', system-ui, -apple-system, sans-serif;
-  --font-mono:    'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-display: 'Schibsted Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body:    'Geist', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:    'Geist Mono', 'Space Mono', ui-monospace, SFMono-Regular, monospace;
 
   /* Radii & Elevation */
   --radius-sm:   6px;

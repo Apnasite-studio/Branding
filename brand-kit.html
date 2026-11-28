@@ -140,22 +140,25 @@
         <span class="badge">Brand Identity &amp; Design System</span>
         <h1>ApnaSite Studio</h1>
         <p class="subtitle">
-          Color palette, vector marks, and digital assets for <strong>apnasite.studio</strong> —
-          fast, local-first websites built for Indian businesses. Click any swatch to copy its hex code.
+          Color palette, pure-vector marks, and digital assets for <strong>apnasite.studio</strong> —
+          fast, mobile-first websites for Indian small businesses across India. Click any swatch to copy its hex code.
         </p>
       </div>
     </header>
 
-    <h2>1. Brand Greens</h2>
+    <h2>1. Web Interactive Greens (apnasite.studio)</h2>
+    <div class="grid" id="web-greens"></div>
+
+    <h2>2. Brand Identity Greens</h2>
     <div class="grid" id="brand-greens"></div>
 
-    <h2>2. Warm Ivory &amp; Neutrals</h2>
+    <h2>3. Warm Ivory &amp; Neutrals</h2>
     <div class="grid" id="neutrals"></div>
 
-    <h2>3. Accents &amp; Semantic Colors</h2>
+    <h2>4. Accents &amp; Semantic Colors</h2>
     <div class="grid" id="accents"></div>
 
-    <h2>4. Logo &amp; Icon Lockups</h2>
+    <h2>5. Logo &amp; Icon Lockups</h2>
     <div class="lockups">
       <div class="surface-card surface-light">
         <img class="wordmark" src="Assets/logo.svg" alt="ApnaSite Primary Logo" />
@@ -169,7 +172,7 @@
       </div>
     </div>
 
-    <h2>5. Generated Social &amp; Web Assets</h2>
+    <h2>6. Generated Social &amp; Web Assets</h2>
     <div class="assets-grid">
       <div class="asset-preview">
         <img src="Assets/og-image.png" alt="Open Graph Card" />
@@ -190,6 +193,14 @@
 
   <script>
     const groups = {
+      "web-greens": [
+        { name: "Emerald CTA", hex: "#047857", token: "--color-web-primary", role: "Primary CTA buttons & links", lightText: true },
+        { name: "Emerald Hover", hex: "#065f46", token: "--color-web-hover", role: "Button hover / pressed state", lightText: true },
+        { name: "Emerald Deep", hex: "#064e3b", token: "--color-web-deep", role: "Sticky banner & footer surface", lightText: true },
+        { name: "Emerald Soft", hex: "#d1fae5", token: "--color-web-soft", role: "Soft tint badges & pills", lightText: false },
+        { name: "Emerald Faint", hex: "#ecfdf5", token: "--color-web-faint", role: "Subtle section wash", lightText: false },
+        { name: "Emerald Pale", hex: "#a7f3d0", token: "--color-web-pale", role: "Dark-surface icon accents", lightText: false }
+      ],
       "brand-greens": [
         { name: "Forest Ink", hex: "#023010", token: "--color-brand-950", role: "Wordmark ink & headings", lightText: true },
         { name: "Apna Forest", hex: "#083315", token: "--color-brand-900", role: "Primary brand & icon surface", lightText: true },
