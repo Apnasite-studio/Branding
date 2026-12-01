@@ -14,8 +14,8 @@ All products (`apnasite.studio`, `Leads-Dashboard`, `client-dashboard`, and vect
 ### Emerald Greens
 | Swatch | Token | Hex | Role |
 | :--- | :--- | :--- | :--- |
-| Emerald 950 | `--color-brand-950` | `#022c22` | Dark-mode canvas, deepest wordmark ink |
-| Emerald Deep | `--color-brand-900` | `#064e3b` | Sticky banner, footer, sidebar, app icon background |
+| Emerald 950 | `--color-brand-950` | `#022c22` | Dark-mode canvas |
+| Emerald Deep | `--color-brand-900` | `#064e3b` | Sticky banner, footer, sidebar, wordmark & app icon |
 | Emerald Dark | `--color-brand-800` | `#065f46` | Button hover / pressed state |
 | Emerald Primary | `--color-brand-700` | `#047857` | **Primary CTA buttons, links, focus rings** |
 | Emerald 600 | `--color-brand-600` | `#059669` | Secondary interactive green |
